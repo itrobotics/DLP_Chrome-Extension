@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "AI 送出前檢查｜文字示範版",
+  "version": "0.1.0",
+  "description": "在 ChatGPT 送出前，以本機規則檢查常見敏感文字格式。",
+  "content_scripts": [
+    {
+      "matches": ["https://chatgpt.com/*"],
+      "js": ["detector.js", "integration.js", "content.js"],
+      "run_at": "document_start",
+      "all_frames": false
+    }
+  ]
+}
